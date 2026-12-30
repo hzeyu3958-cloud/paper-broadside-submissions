@@ -9,7 +9,7 @@
 | # | 论文 | 核查的问题 | 状态 |
 | --- | --- | --- | --- |
 | 1 | Singh, Ashtekar, Dutta. *Natural Sit-to-Stand Motion Synthesis For Humanoids via Guided Assistance Curricula and Staged Rewards*. arXiv:2608.20823v1 | 论文 §3 的成功判据只列 3 项，公开评估代码还要求末 1 s 内捕获点位于足底支撑凸包内 | **已合并并登记**：[PR #24](https://github.com/stlin256/paper-broadside/pull/24) → PIR-2026-000078 / EVID-000082（E2，未评估） |
-| 2 | Jiang 等. *A Two-Stage Reinforcement Learning Framework for Humanoid Robot Sitting and Standing-Up*. Biomimetics 2025, 10(11), 783 | 正文称坐下任务成功率 95%，表 3 按任一汇总口径均为 55/60 = 91.7%；表 3 的「A/B」记法未定义 | **草稿**，未提交 |
+| 2 | Jiang 等. *A Two-Stage Reinforcement Learning Framework for Humanoid Robot Sitting and Standing-Up*. Biomimetics 2025, 10(11), 783 | 正文称坐下任务成功率 95%，表 3 按任一汇总口径均为 55/60 = 91.7%；表 3 的「A/B」记法未定义 | **Draft PR 已提交**：[PR #102](https://github.com/stlin256/paper-broadside/pull/102)，待维护者复核 |
 
 ## 目录
 
@@ -18,9 +18,15 @@ submissions/
 ├── natural-sts-success-criterion/   # 投稿 1
 │   ├── README.md                   # 投稿正文（与 PR #24 提交 29162f3 一致）
 │   └── pr-body.md                  # PR 摘要正文
-└── two-stage-sit-stand-95pct/       # 投稿 2
-    └── README.md                   # 投稿正文草稿
-```
+├── two-stage-sit-stand-95pct/       # 投稿 2
+│   ├── README.md                   # 投稿正文
+│   └── pr-body.md                  # PR 摘要正文
+└── comparisons/                    # 人工比对材料（未投稿）
+    └── jiang-2025-vs-kungfubot-2025.md   # Jiang 等 §3.3 与 KungfuBot §3.2 的逐句对照
+
+## 比对材料（未投稿）
+
+`comparisons/jiang-2025-vs-kungfubot-2025.md` 并列了 Jiang 等 §3.3 与 KungfuBot（arXiv:2506.12851v1）§3.2.1–3.2.2 的原文：两处的公式与推导步骤相同，Jiang 等没有引用 KungfuBot，也没有给出 KungfuBot §3.2.3 的 σ 更新规则。该文件只列可核对的日期和位置，不构成抄袭认定，是否投稿尚未决定。
 
 ## 相关链接
 

@@ -30,13 +30,13 @@
 1. 已在正文与摘要补入上述逐 lane 计数对照及「0 例仅因 `held_cp` 失败」的推论（含前提与替代情形），保留对原 Table 3 实际运行版本、另一策略与消融实验的限界；未重跑仿真。
 2. 已列出 README L77 的作者声明，并注明缺少运行版本记录的局限。
 3. 已删除四条旁支线索（含「分母未闭合」「未归类」推断及对 3.5474 / 3.5426 两种平均口径的推断），本 PR 仅保留单一判据差异主张。
-4. 已按当前 CONTRIBUTING.md 更新授权确认：原创文档 MITNC-1.0（No Claude），原创数据 CC BY 4.0。
+4. 已按当前 CONTRIBUTING.md 更新授权确认：原创文档 MITNC-1.0，原创数据 CC BY 4.0。
 
 ## 公开前确认
 - [x] 已查重并核对来源、适用条件、反证和局限
 - [x] 已披露 AI 工具、独立性和利益关系，操作者亲自核对同意公开（AI 工具 WorkBuddy，模型 DeepSeek-V4.1-Flash，用于检索、源码比对与数值复算；未实际安装 MuJoCo 重跑 400 次评估；与论文作者及目标仓库无利益关系）
 - [x] 不含隐私、未授权材料、个人指控或虚构结果
-- [x] 同意按 [MITNC-1.0（No Claude）](https://github.com/stlin256/paper-broadside/blob/main/LICENSE) 提供原创代码和文档、按 [CC BY 4.0](https://github.com/stlin256/paper-broadside/blob/main/DATA-LICENSE.md) 提供原创数据（依据当前 CONTRIBUTING.md）
+- [x] 同意按 [MITNC-1.0](https://github.com/stlin256/paper-broadside/blob/main/LICENSE) 提供原创代码和文档、按 [CC BY 4.0](https://github.com/stlin256/paper-broadside/blob/main/DATA-LICENSE.md) 提供原创数据（依据当前 CONTRIBUTING.md）
 
 维护者请核对编号、依赖组、事件、冲突回避和复核人数。仅 Markdown 的 PR 需关联结构化登记。
 - [x] 无新增附件；全部依据固定提交与 arXiv 版本链接，可公开核验

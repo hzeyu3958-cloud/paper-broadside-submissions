@@ -50,5 +50,5 @@
 - 未做的实验：未安装 MuJoCo 环境实际重跑 400 次评估；上述数值核对基于随附 `eval_*.json` 与源码静态检查。
 - AI 参与：本次调查由 AI 辅助完成检索、源码比对与数值复算，由操作者核对后投稿。
 - 利益关系：与论文作者、机构及目标仓库无利益关系；不向第三方举报，不自行合并或批量投递。
-- 许可：本投稿为原创文档，按 [MITNC-1.0（No Claude）](https://github.com/stlin256/paper-broadside/blob/main/LICENSE) 提供；原创数据按 [CC BY 4.0](https://github.com/stlin256/paper-broadside/blob/main/DATA-LICENSE.md) 提供。引用的论文与作者仓库材料保留原许可，仅以固定链接引用。
+- 许可：本投稿为原创文档，按 [MITNC-1.0](https://github.com/stlin256/paper-broadside/blob/main/LICENSE) 提供；原创数据按 [CC BY 4.0](https://github.com/stlin256/paper-broadside/blob/main/DATA-LICENSE.md) 提供。引用的论文与作者仓库材料保留原许可，仅以固定链接引用。
 - 附件：无新增附件，全部依据固定提交与 arXiv 版本链接，可公开核验。引用时请一并给出 PIR 编号、相关 EVID、记录链接与访问日期，并直接引用原论文与代码。

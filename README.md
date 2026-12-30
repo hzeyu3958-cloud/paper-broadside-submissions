@@ -1,0 +1,32 @@
+# paper-broadside-submissions
+
+向 [stlin256/paper-broadside](https://github.com/stlin256/paper-broadside)（开放的 AI 论文证据登记库）提交的论文核查投稿存档。
+
+说明：这里记录的是**可核对的具体问题**（判据描述、数字口径等），不是对论文真伪或学术不端的认定。
+
+## 投稿一览
+
+| # | 论文 | 核查的问题 | 状态 |
+| --- | --- | --- | --- |
+| 1 | Singh, Ashtekar, Dutta. *Natural Sit-to-Stand Motion Synthesis For Humanoids via Guided Assistance Curricula and Staged Rewards*. arXiv:2608.20823v1 | 论文 §3 的成功判据只列 3 项，公开评估代码还要求末 1 s 内捕获点位于足底支撑凸包内 | **已合并并登记**：[PR #24](https://github.com/stlin256/paper-broadside/pull/24) → PIR-2026-000078 / EVID-000082（E2，未评估） |
+| 2 | Jiang 等. *A Two-Stage Reinforcement Learning Framework for Humanoid Robot Sitting and Standing-Up*. Biomimetics 2025, 10(11), 783 | 正文称坐下任务成功率 95%，表 3 按任一汇总口径均为 55/60 = 91.7%；表 3 的「A/B」记法未定义 | **草稿**，未提交 |
+
+## 目录
+
+```
+submissions/
+├── natural-sts-success-criterion/   # 投稿 1
+│   ├── README.md                   # 投稿正文（与 PR #24 提交 29162f3 一致）
+│   └── pr-body.md                  # PR 摘要正文
+└── two-stage-sit-stand-95pct/       # 投稿 2
+    └── README.md                   # 投稿正文草稿
+```
+
+## 相关链接
+
+- 案件页：https://stlin256.github.io/paper-broadside/cases/PIR-2026-000078/
+- 目标仓库的贡献规则：[AGENTS.md](https://github.com/stlin256/paper-broadside/blob/main/AGENTS.md) · [METHODOLOGY.md](https://github.com/stlin256/paper-broadside/blob/main/METHODOLOGY.md)
+
+## 许可
+
+原创文档按 MITNC-1.0（No Claude）提供，原创数据按 CC BY 4.0 提供，与目标仓库一致。引用的论文与第三方材料保留原许可。
